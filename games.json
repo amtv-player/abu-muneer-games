@@ -336,5 +336,17 @@
   "cover": "covers/furryrpg.png",
   "url": "roms/furryrpg.sfc",
   "size": 6291456
+ },
+ {
+  "slug": "jc",
+  "system": "psx",
+  "title_ar": "جوني كاستاواي",
+  "title_en": "Johnny Castaway",
+  "author": "huntergdavis",
+  "license": "GPL-3.0",
+  "desc_ar": "لعبة/شاشة تفاعلية على البلايستيشن ١: جزيرة وقرد صغير ومشاهد متحركة. أول لعبة PS1 مجانية جوّا التطبيق.",
+  "file": "johnnycastawayps1.bin",
+  "cover": "covers/jc.png",
+  "url": "roms/johnnycastawayps1.bin"
  }
 ]
