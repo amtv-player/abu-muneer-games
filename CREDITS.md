@@ -31,9 +31,10 @@
 | الرامي الأفقي | Horizontal Shooter | PVSnesLib / Alekmaul | SNES | MIT + CC0 |
 | أوول: البحث عن المال | Uwol: Quest for Money | Alekmaul / Mojon Twins / KungFuFurby | SNES | CC BY-NC-SA 3.0 |
 | فروي آر بي جي | Furry RPG | Ramsis | SNES | Freeware / open source |
+| جوني كاستاواي | Johnny Castaway | huntergdavis | PS1 | GPL-3.0 |
 
 ## محرّك التشغيل
 
 EmulatorJS (GPL-2.0) — https://github.com/EmulatorJS/EmulatorJS
 
-المحرّكات: FCEUmm (NES)، Gambatte (GB/GBC)، mGBA (GBA)، Snes9x (SNES)، pcsx_rearmed (PS1) — كلها مفتوحة المصدر.
+المحرّكات: FCEUmm (NES)، Gambatte (GB/GBC)، mGBA (GBA)، Snes9x (SNES)، PCSX-ReARMed (PS1) — كلها مفتوحة المصدر.
